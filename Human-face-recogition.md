@@ -1,7 +1,10 @@
 [Installing Dlib on Anaconda Python on Windows](http://www.codesofinterest.com/2016/10/installing-dlib-on-anaconda-python-on.html)
+
 wget http://dlib.net/files/shape_predictor_68_face_landmarks.dat.bz2
 bunzip2 bunzip2 shape_predictor_68_face_landmarks.dat.bz2
 pip install dlib
+
+***
 
 [Massive face dataset](http://www.face-rec.org/databases/)
 

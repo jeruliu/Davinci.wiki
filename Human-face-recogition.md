@@ -14,3 +14,9 @@ Fascinating idea how to merge multiple faces into a symmetric one, just for fun.
 
 This website crawled 0.5 million images of celebrities from IMDb and Wikipedia that we make public on this website. This is the largest public dataset for age prediction to date. 
 
+***
+
+[Age and Gender Classification using Convolutional Neural Networks](https://www.openu.ac.il/home/hassner/projects/cnn_agegender/)
+
+Provided the convolutional neural network models for age and gender classification used in the paper
+

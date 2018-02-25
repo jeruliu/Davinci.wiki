@@ -2,3 +2,5 @@
 
 [Massive face dataset](http://www.face-rec.org/databases/)
 
+[Average face tutorial](http://www.learnopencv.com/average-face-opencv-c-python-tutorial/)
+

@@ -2,9 +2,15 @@
 
 [Massive face dataset](http://www.face-rec.org/databases/)
 
+***
+
 [Average face tutorial](http://www.learnopencv.com/average-face-opencv-c-python-tutorial/)
+
 Fascinating idea how to merge multiple faces into a symmetric one, just for fun.
 
+***
+
 [IMDB-WIKI – 500k+ face images with age and gender labels](https://data.vision.ee.ethz.ch/cvl/rrothe/imdb-wiki/)
+
 This website crawled 0.5 million images of celebrities from IMDb and Wikipedia that we make public on this website. This is the largest public dataset for age prediction to date. 
 

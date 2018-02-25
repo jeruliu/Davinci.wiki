@@ -28,3 +28,6 @@ This website crawled 0.5 million images of celebrities from IMDb and Wikipedia t
 
 Provided the convolutional neural network models for age and gender classification used in the paper
 
+***
+
+[Rude Carnie: Age and Gender Deep Learning with TensorFlow](https://github.com/dpressel/rude-carnie)
